@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="css/style.css">
+    <title>EmojiVerse — Find Your Vibe</title>
+  </head>
+  <body>
+    <div class="blobs">
+      <div class="blob blob-1"></div>
+      <div class="blob blob-2"></div>
+      <div class="blob blob-3"></div>
+    </div>
+
+    <header>
+      <div class="logo">EmojiVerse</div>
+      <p class="tagline">Find • Copy • Vibe</p>
+      <div class="emoji-burst">🎉 ✨ 🚀 💫 🎊</div>
+    </header>
+
+    <div class="search-section">
+      <div class="search-box">
+        <span class="search-icon">🔍</span>
+        <input
+          type="text"
+          id="searchInput"
+          placeholder="Search emojis… try 'smile', 'heart', 'fire'"
+          autocomplete="off"
+          autofocus
+        />
+        <button class="clear-btn" id="clearBtn" title="Clear search">✕</button>
+      </div>
+    </div>
+
+    <div class="stats-bar" id="statsBar">
+      <span id="countText">Loading emojis…</span>
+      <div class="category-chips" id="categoryChips"></div>
+    </div>
+
+    <main>
+      <div class="loading" id="loadingEl">⏳</div>
+      <div class="emoji-grid" id="grid" style="display: none"></div>
+      <div class="empty" id="emptyState" style="display: none">
+        <span class="big-emoji">🤷</span>
+        <h3>No emojis found</h3>
+        <p>Try a different word — maybe "laugh", "love", or "star"?</p>
+      </div>
+    </main>
+
+    <div class="toast" id="toast"></div>
+    <script src="js/index.js"></script>
+  </body>
+</html>
